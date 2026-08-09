@@ -1,0 +1,101 @@
+{
+  "n_features": 40,
+  "features": [
+    "Elevation",
+    "Horizontal_Distance_To_Roadways",
+    "Horizontal_Distance_To_Fire_Points",
+    "Wilderness_Area1",
+    "Soil_Type40",
+    "Vertical_Distance_To_Hydrology",
+    "Horizontal_Distance_To_Hydrology",
+    "Euclidean_Distance_To_Hydrology",
+    "Aspect_cos",
+    "Hillshade_9am",
+    "Soil_Type39",
+    "Soil_Type7",
+    "Soil_Type29",
+    "Slope",
+    "Hillshade_3pm",
+    "Soil_Type30",
+    "Hillshade_Noon",
+    "Hillshade_mean",
+    "Soil_Type3",
+    "Soil_Type10",
+    "Soil_Type28",
+    "Soil_Type8",
+    "Aspect",
+    "Soil_Type1",
+    "Soil_Type20",
+    "Soil_Type19",
+    "Aspect_sin",
+    "Wilderness_Area3",
+    "Soil_Type9",
+    "Soil_Type36",
+    "Soil_Type21",
+    "Soil_Type35",
+    "Soil_Type38",
+    "Soil_Type17",
+    "Soil_Type26",
+    "Soil_Type14",
+    "Soil_Type11",
+    "Soil_Type27",
+    "Soil_Type37",
+    "Soil_Type13"
+  ],
+  "class_weight": "balanced",
+  "hyperparameters": {
+    "learning_rate": 0.1,
+    "max_iter": 300,
+    "max_leaf_nodes": 127,
+    "min_samples_leaf": 50,
+    "l2_regularization": 1.0
+  },
+  "seed": 42,
+  "tolerance_used": 0.005,
+  "validation_macro_f1": 0.9271,
+  "test_macro_f1": 0.9273,
+  "test_accuracy": 0.9464,
+  "test_balanced_accuracy": 0.943,
+  "comparison_table": [
+    {
+      "model": "HistGB weighted (top 10)",
+      "n_features": 10,
+      "accuracy": 0.9246,
+      "balanced_acc": 0.9379,
+      "macro_F1": 0.91,
+      "fit_seconds": 78.0
+    },
+    {
+      "model": "HistGB weighted (top 20)",
+      "n_features": 20,
+      "accuracy": 0.9361,
+      "balanced_acc": 0.9433,
+      "macro_F1": 0.9193,
+      "fit_seconds": 113.5
+    },
+    {
+      "model": "HistGB weighted (top 30)",
+      "n_features": 30,
+      "accuracy": 0.9344,
+      "balanced_acc": 0.9418,
+      "macro_F1": 0.9191,
+      "fit_seconds": 158.1
+    },
+    {
+      "model": "HistGB weighted (top 40)",
+      "n_features": 40,
+      "accuracy": 0.9448,
+      "balanced_acc": 0.9448,
+      "macro_F1": 0.9271,
+      "fit_seconds": 229.6
+    },
+    {
+      "model": "HistGB weighted (58 features, all)",
+      "n_features": 58,
+      "accuracy": 0.9406,
+      "balanced_acc": 0.9453,
+      "macro_F1": 0.9253,
+      "fit_seconds": 300.7
+    }
+  ]
+}
